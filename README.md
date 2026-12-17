@@ -33,7 +33,7 @@ I build web apps with React, Node.js and Python. I like projects with real users
 
 - Meta Full-Stack Engineer Professional Certificate (Coursera)
 - Harvard CS50: Introduction to Computer Science (completed May 2025)
-- Languages: Russian (native), English (B2)
+- Languages: Russian (native), English (C1)
 
 ## Get in touch
 
